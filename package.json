@@ -1,0 +1,19 @@
+{
+  "name": "drugs-app-backend",
+  "version": "1.0.0",
+  "description": "Drug Management System Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "seed": "node seed.js",
+    "client-install": "cd client && npm install",
+    "install-all": "npm install && npm run client-install"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.0"
+  }
+}
